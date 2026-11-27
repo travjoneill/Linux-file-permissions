@@ -14,7 +14,7 @@ Below are the contents of the `/home/researcher2/projects` directory. The `ls -l
 ls -l /home/researcher2/projects
 ```
 
-![Directory contents and permissions output](images/01.png)
+![Directory contents and permissions output](images/File Permissions 1.png)
 
 ---
 
